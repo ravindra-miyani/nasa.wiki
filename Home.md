@@ -46,6 +46,18 @@
 
 > }
 
+
+**Complete NASA API List.**
+
+   1. http://www.nasa.in/api/neo/save-neo (Get NEO from NASA and stores it in our database)
+       - Output :  {"content":{"message":"Data saved successfully"}}  
+ 
+   2. http://www.nasa.in/api/neo/hazardous (Get potentially hazardous asteroids)
+       - Output :  {"content":{"message":"Data saved successfully"}}  
+ 
+            
+
+
            
 
                  
