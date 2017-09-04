@@ -58,8 +58,14 @@
 
    3. http://www.nasa.in/api/neo/fastest/{true|false} (Get fastest haz/non-haz ateroid based on the kilometers_per_hour. By default it will return fastest non-haz ateroid )
         > Output :  {"content":{"result_set":[{"id":"155","name":"(2015 CX12)","reference_id":"3710160","speed":"85713.2418355560","is_hazardous":"1","neo_date":"2017-09-01"}],"count":1}}
+
+
+   4. http://www.nasa.in/api/neo/best-year/{true|false} (Get year with most haz/non-haz ateroid based on parameter. By default it will return year with most non-haz ateroid )
+        > Output : {"content":{"result_set"[{"neo_best_year":"2017","total_number_of_ateroids":"2"}],"count":1}}
  
-            
+   5. http://www.nasa.in/api/neo/best-month/{true|false} (Get month with most haz/non-haz ateroid based on parameter. By default it will return month with most non-haz ateroid )
+        > Output : {"content":{"result_set":[{"neo_best_month":"9","total_number_of_ateroids":"1"}],"count":1}}
+          
 
 
            
