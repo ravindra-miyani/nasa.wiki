@@ -53,7 +53,7 @@
        - Output :  {"content":{"message":"Data saved successfully"}}  
  
    2. http://www.nasa.in/api/neo/hazardous (Get potentially hazardous asteroids)
-       - Output :  {"content":{"message":"Data saved successfully"}}  
+       - > Output :  {"content":{"result_set":[{"id":"155","name":"(2015 CX12)","reference_id":"3710160","speed":"85713.2418355560","is_hazardous":"1","neo_date":"2017-09-01"},{"id":"177","name":"418416 (2008 LV16)","reference_id":"2418416","speed":"46197.3518459410","is_hazardous":"1","neo_date":"2017-08-31"}],"count":2}} 
  
             
 
