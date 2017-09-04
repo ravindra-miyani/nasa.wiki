@@ -5,14 +5,12 @@
            1. Install PhalconPHP
            2. Setup Nginx or alternative web server.
                   I have used nginx and following is the complete nginx setup file with PhalconPHP.
-                 >  server {
+    
+    > server {
 >         listen   80;
->      
-
 >         server_name www.nasa.in;
 >         root /usr/share/nginx/html/projects/nasa;
 >         index index.php index.html index.htm;
-
 >         autoindex on;
 >       
 >         location  /api {
@@ -29,8 +27,6 @@
 >             }      
 >         }
 
-
-
 >         # pass the PHP scripts to FastCGI server listening on the php-fpm socket
 >         location ~ \.php$ {
 >                 try_files $uri =404;
@@ -45,9 +41,3 @@
 >                 deny all;
 >         }
 > }
-
- 
-
-
-
-
